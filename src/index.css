@@ -1,0 +1,111 @@
+:root {
+  --bg: #f6f3ec;
+  --surface: #ffffff;
+  --surface-2: #f1ece2;
+  --text: #1e2420;
+  --muted: #6a716b;
+  --border: #e2dbcf;
+  --primary: #2f6f4e;
+  --primary-hover: #275d41;
+  --primary-soft: #e3efe7;
+  --on-primary: #ffffff;
+  --accent: #e07a3a;
+  --danger: #b93a26;
+  --danger-soft: #fbe7e3;
+
+  --meal-sniadanie: #b7790f;
+  --meal-sniadanie-soft: #fbf0d9;
+  --meal-obiad: #2f6f4e;
+  --meal-obiad-soft: #e3efe7;
+  --meal-kolacja: #5157b8;
+  --meal-kolacja-soft: #e8e9f8;
+
+  --radius: 12px;
+  --radius-sm: 8px;
+  --shadow: 0 1px 2px rgb(30 36 32 / 0.06), 0 4px 14px rgb(30 36 32 / 0.05);
+  --shadow-lg: 0 20px 50px rgb(30 36 32 / 0.25);
+
+  color-scheme: light dark;
+  font-family: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  font-size: 15px;
+  line-height: 1.45;
+  color: var(--text);
+  background: var(--bg);
+  -webkit-font-smoothing: antialiased;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #151916;
+    --surface: #1e2420;
+    --surface-2: #262d28;
+    --text: #e9ece8;
+    --muted: #9aa39c;
+    --border: #333b35;
+    --primary: #5fb486;
+    --primary-hover: #74c497;
+    --primary-soft: #23382c;
+    --on-primary: #0f1a13;
+    --accent: #ec8d50;
+    --danger: #f08470;
+    --danger-soft: #3a2420;
+
+    --meal-sniadanie: #e6b04a;
+    --meal-sniadanie-soft: #3a311d;
+    --meal-obiad: #5fb486;
+    --meal-obiad-soft: #23382c;
+    --meal-kolacja: #9ca1f0;
+    --meal-kolacja-soft: #2a2c45;
+
+    --shadow: 0 1px 2px rgb(0 0 0 / 0.3);
+    --shadow-lg: 0 20px 50px rgb(0 0 0 / 0.5);
+  }
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
+
+:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}

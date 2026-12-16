@@ -3,6 +3,8 @@
 Aplikacja do planowania posiłków na cały tydzień. Z zaplanowanych przepisów sama
 składa listę zakupów, z ilościami przeliczonymi na liczbę porcji.
 
+**Wersja online:** https://21vsn.github.io/planer-posilkow/
+
 ![Plan tygodnia](docs/plan.png)
 
 ## Co potrafi
@@ -34,6 +36,13 @@ npm run lint      # oxlint
 npm run build     # wersja produkcyjna w dist/
 npm run preview   # podgląd wersji produkcyjnej
 ```
+
+## Publikacja
+
+Każdy push na gałąź `main` uruchamia workflow `.github/workflows/deploy.yml`.
+Workflow sprawdza kod (lint i testy), buduje aplikację i publikuje ją na GitHub Pages.
+W ustawieniach repozytorium (**Settings → Pages**) jako źródło musi być wybrane **GitHub Actions**.
+Ręcznie publikację można uruchomić w zakładce **Actions → Publikacja na GitHub Pages → Run workflow**.
 
 ## Struktura
 
